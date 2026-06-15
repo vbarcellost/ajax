@@ -37,8 +37,8 @@
     </div>
 
     <script>
-        // Usuário do GitHub a ser buscado
-        const GITHUB_USER = 'ogiansouza';
+
+        const GITHUB_USER = 'vbarcellost';
 
         // Seleciona os elementos do DOM que serão preenchidos
         const avatarEl       = document.querySelector('.profile-avatar');
@@ -50,10 +50,6 @@
         const profileLinkEl  = document.getElementById('profile-link');
         const errorEl        = document.getElementById('error-message');
 
-        /**
-         * Preenche o DOM com os dados recebidos da API do GitHub.
-         * @param {Object} data - Objeto JSON retornado pela API
-         */
         function preencherPerfil(data) {
             avatarEl.src              = data.avatar_url;
             avatarEl.alt              = `Avatar de ${data.name || data.login}`;
@@ -65,19 +61,13 @@
             profileLinkEl.href        = data.html_url;
         }
 
-        /**
-         * Exibe a mensagem de erro na tela.
-         */
         function exibirErro() {
             errorEl.style.display = 'block';
             nameEl.textContent    = 'Erro ao carregar';
             usernameEl.textContent = '';
         }
 
-        /**
-         * Faz a requisição AJAX à API pública do GitHub usando Fetch API.
-         * Utiliza async/await com try/catch para tratamento de erros.
-         */
+
         async function buscarDadosGitHub() {
             const url = `https://api.github.com/users/${GITHUB_USER}`;
 

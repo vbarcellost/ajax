@@ -1,5 +1,5 @@
 :root {
-    --header-color: #01a3a4;
+    --header-color: #020889;
     --bg-color: #eee;
 }
 
@@ -70,7 +70,7 @@ header .container {
 .numbers-item h4 {
     font-size: .3em;
 }
-/* ── Mensagem de erro ─────────────────────────────── */
+
 .error-message {
     display: none;
     background-color: #ff6b6b;
@@ -85,7 +85,7 @@ header .container {
     margin-right: auto;
 }
 
-/* ── Animação de carregamento nos números ─────────── */
+
 .numbers-item span {
     display: inline-block;
     min-width: 1ch;
